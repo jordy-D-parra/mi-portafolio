@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Nombre | Desarrollador Backend</title>
+    
+    <!-- Fuentes necesarias para el CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Tu hoja de estilos -->
+    <link rel="stylesheet" href="css/portafolio.css">
+</head>
+<body>
+    <header class="hero-header">
+        <div class="hero-inner">
+            <img
+                class="hero-photo"
+                src="img/foto_1mb.jpg"
+                alt="Foto de Tu Nombre"
+                width="160"
+                height="160"
+            />
+            <h1 class="hero-name">Tu Nombre</h1>
+            <p class="hero-tagline">
+                Construyo sistemas que resuelven problemas reales, y los pongo en producción.
+            </p>
+        </div>
+    </header>
+
+    <div class="divider"></div>
+
+        <section class="skills-section" id="habilidades">
+        <div class="section-head">
+            <h2>Habilidades técnicas</h2>
+            <p class="section-sub">Habilidades técnicas que respaldan mi portafolio.</p>
+        </div>
+
+        <div class="bento-skills">
+
+            <!-- 1. Backend y Datos -->
+            <article class="skill-card">
+                <h3 class="skill-card-title">Backend y Datos</h3>
+                <div class="skill-item"><span class="skill-name">PHP / Laravel</span></div>
+                <div class="skill-item"><span class="skill-name">PostgreSQL/MySQL</span></div>
+                <div class="skill-item"><span class="skill-name">Modelado de datos</span></div>
+                <div class="skill-item"><span class="skill-name">Autenticación y control de acceso (RBAC)</span></div>
+                <div class="skill-item"><span class="skill-name">Eloquent ORM</span></div>
+            </article>
+
+            <!-- 2. Frontend -->
+            <article class="skill-card">
+                <h3 class="skill-card-title">Desarrollo Frontend</h3>
+                <div class="skill-item"><span class="skill-name">Blade + Bootstrap</span></div>
+                <div class="skill-item"><span class="skill-name">JavaScript (AJAX / fetch)</span></div>
+                <div class="skill-item"><span class="skill-name">Maquetación responsiva</span></div>
+                <div class="skill-item"><span class="skill-name">Consumo de APIs</span></div>
+                <div class="skill-item"><span class="skill-name">Vue / React <span class="skill-status">(en curso)</span></span></div>
+            </article>
+
+            <!-- 3. Infraestructura -->
+            <article class="skill-card">
+                <h3 class="skill-card-title">Infraestructura</h3>
+                <div class="skill-item"><span class="skill-name">Entornos Linux (Desktop y CLI)</span></div>
+                <div class="skill-item"><span class="skill-name">Despliegue web (hosting / PaaS)</span></div>
+                <div class="skill-item"><span class="skill-name">Configuración de entornos de desarrollo (LAMP/LEMP)</span></div>
+                <div class="skill-item"><span class="skill-name">Docker <span class="skill-status">(en curso)</span></span></div>
+            </article>
+
+            <!-- 4. Calidad y Flujo -->
+            <article class="skill-card">
+                <h3 class="skill-card-title">Calidad y Flujo</h3>
+                <div class="skill-item"><span class="skill-name">Git / GitHub</span></div>
+                <div class="skill-item"><span class="skill-name">Scrum</span></div>
+                <div class="skill-item"><span class="skill-name">Documentación técnica</span></div>
+                <div class="skill-item"><span class="skill-name">k6 <span class="skill-status">(en curso)</span></span></div>
+                <div class="skill-item"><span class="skill-name">PHPUnit <span class="skill-status">(en curso)</span></span></div>
+            </article>
+
+        </div>
+    </section>
+    <section class="projects-section" id="proyectos">
+        <div class="section-head">
+            <h2>Proyectos</h2>
+            <p class="section-sub">Sistemas que construí, desplegué y documenté.</p>
+        </div>
+
+        <div class="bento-projects">
+
+            <!-- Proyecto destacado -->
+            <article class="project-card project-featured">
+                <div class="project-top">
+                    <span class="project-label">Proyecto destacado</span>
+                    <h3>SIGIET — Sistema de Gestión de Inventario de Equipos Tecnológicos</h3>
+                </div>
+                <p>
+                    Proyecto sociotecnológico del PNF en Informática para la Gobernación del Estado Yaracuy.
+                    Integra inventario, solicitudes de préstamo y servicio técnico. Acceso restringido:
+                    el administrador da de alta a los trabajadores y les crea sus credenciales, conforme
+                    a los requisitos de seguridad de la institución.
+                </p>
+                <p>
+                    Equipo de 5 personas. Mi rol: backend, modelo de datos PostgreSQL, permisos por rol,
+                    auditoría de acciones y despliegue en producción.
+                </p>
+                <div class="tags">
+                    <span class="tag">Laravel</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">Bootstrap</span>
+                    <span class="tag">Blade</span>
+                    <span class="tag">AlwaysData</span>
+                </div>
+                <div class="demo">
+                    Demo: <a href="https://sigiet.alwaysdata.net" target="_blank" rel="noopener">sigiet.alwaysdata.net</a>
+                    — usuario <code>prueba</code> / contraseña <code>prueba</code>
+                </div>
+            </article>
+
+            <!-- Proyecto secundario -->
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-label">En desarrollo</span>
+                    <h3>API REST con tests y CI/CD</h3>
+                </div>
+                <p>
+                    API propia documentada con OpenAPI, autenticación por tokens (Sanctum),
+                    tests con PHPUnit y pipeline de GitHub Actions.
+                </p>
+                <div class="tags">
+                    <span class="tag">Laravel</span>
+                    <span class="tag">Sanctum</span>
+                    <span class="tag">PHPUnit</span>
+                    <span class="tag">GitHub Actions</span>
+                </div>
+            </article>
+
+            <!-- Proyecto secundario -->
+            <article class="project-card">
+                <div class="project-top">
+                    <span class="project-label">En planificación</span>
+                    <h3>Sistema de registro de ganado con sincronización offline</h3>
+                </div>
+                <p>
+                    MVP para ganaderos de Yaracuy: registro de animales con foto de arete, inventario
+                    web y sincronización desde el teléfono cuando hay red. Validado con ganaderos reales.
+                </p>
+                <div class="tags">
+                    <span class="tag">Laravel</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">PWA</span>
+                    <span class="tag">Python</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+    
+    <section class="about-contact" id="sobre-mi">
+        <div class="bento-about">
+
+            <!-- Sobre mí -->
+            <article class="about-card">
+                <h2 class="about-title">Sobre mí</h2>
+                <p>
+                    Estudiante de Ingeniería en Informática (PNF, UPT) en Yaracuy, Venezuela, a un año
+                    de graduarme. Me interesa el backend, la infraestructura y el software que resuelve
+                    problemas concretos. Documento lo que construyo y reconozco lo que aún estoy
+                    aprendiendo. Busco oportunidades remotas junior donde pueda seguir creciendo.
+                </p>
+                <p>
+                    Fuera del código, administro mi propio entorno Linux (Arch), gestiono PostgreSQL
+                    por terminal y me gusta entender cómo funcionan las cosas por dentro antes de usarlas.
+                </p>
+            </article>
+
+            <!-- Contacto -->
+            <article class="contact-card">
+                <h2 class="contact-title">Contacto</h2>
+                <ul class="contact-list">
+                    <li>
+                        <span class="contact-label">Correo</span>
+                        <a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">GitHub</span>
+                        <a href="https://github.com/tu-usuario" target="_blank" rel="noopener">github.com/tu-usuario</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">LinkedIn</span>
+                        <a href="https://linkedin.com/in/tu-usuario" target="_blank" rel="noopener">linkedin.com/in/tu-usuario</a>
+                    </li>
+                    <li>
+                        <span class="contact-label">Demo SIGIET</span>
+                        <a href="https://sigiet.alwaysdata.net" target="_blank" rel="noopener">sigiet.alwaysdata.net</a>
+                    </li>
+                </ul>
+            </article>
+
+        </div>
+
+        <footer class="site-footer">
+            <p>Tu Nombre · Yaracuy, Venezuela · Disponible para oportunidades remotas junior</p>
+            <p class="footer-small">Hecho con HTML y CSS. Sin frameworks.</p>
+        </footer>
+    </section>
+
+</body>
+</html>
