@@ -19,7 +19,7 @@
                 },
                 {
                     "nombre": "JavaScript",
-                    "porcentaje": 20.59
+                    "porcentaje": 20.58
                 },
                 {
                     "nombre": "CSS",
@@ -76,7 +76,7 @@
     ],
     "meta": {
         "total": 3,
-        "generado": "2026-12-10T03:55:08+00:00",
+        "generado": "2026-12-10T04:04:45+00:00",
         "fuente": "API Laravel + GitHub API"
     }
 }
