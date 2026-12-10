@@ -2,12 +2,12 @@
     "data": [
         {
             "nombre": "back-laravel",
-            "descripcion": "Sistema de inventario de equipos tecnológicos, gestión de préstamos y soporte técnico en producción. Cuenta con RBAC, registro de auditoría, conversión automática de correos IMAP a tickets y exportación de 9 reportes en PDF y Excel. Desarrollado con Laravel, PostgreSQL, Blade y Bootstrap.",
+            "descripcion": "Sistema de inventario de equipos tecnológicos, gestión de préstamos y soporte técnico en producción. Cuenta con RBAC, registro de auditoría, conversión automática de correos IMAP a tickets y exportación de 13 reportes en PDF y Excel. Desarrollado con Laravel, PostgreSQL, Blade y Bootstrap.",
             "estrellas": 1,
             "forks": 0,
             "lenguaje_principal": "PHP",
             "url": "https://github.com/jordy-D-parra/back-laravel",
-            "actualizado": "2026-12-10T02:49:45+00:00",
+            "actualizado": "2026-12-10T03:45:50+00:00",
             "lenguajes": [
                 {
                     "nombre": "PHP",
@@ -38,11 +38,11 @@
             "lenguajes": [
                 {
                     "nombre": "HTML",
-                    "porcentaje": 54.33
+                    "porcentaje": 54.44
                 },
                 {
                     "nombre": "CSS",
-                    "porcentaje": 45.67
+                    "porcentaje": 45.56
                 }
             ]
         },
@@ -76,7 +76,7 @@
     ],
     "meta": {
         "total": 3,
-        "generado": "2026-12-10T02:49:47+00:00",
+        "generado": "2026-12-10T03:45:51+00:00",
         "fuente": "API Laravel + GitHub API"
     }
 }
