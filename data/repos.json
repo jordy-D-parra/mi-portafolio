@@ -48,12 +48,12 @@
         },
         {
             "nombre": "api-github",
-            "descripcion": null,
+            "descripcion": "Backend en Laravel que transforma la API de GitHub en JSON estático para mi portafolio. Sincronización, persistencia en SQLite, tests y push automático a GitHub Pages en un solo comando.",
             "estrellas": 0,
             "forks": 0,
             "lenguaje_principal": "Blade",
             "url": "https://github.com/jordy-D-parra/api-github",
-            "actualizado": "2026-12-10T01:54:15+00:00",
+            "actualizado": "2026-12-10T03:55:05+00:00",
             "lenguajes": [
                 {
                     "nombre": "Blade",
@@ -76,7 +76,7 @@
     ],
     "meta": {
         "total": 3,
-        "generado": "2026-12-10T03:45:51+00:00",
+        "generado": "2026-12-10T03:55:08+00:00",
         "fuente": "API Laravel + GitHub API"
     }
 }
