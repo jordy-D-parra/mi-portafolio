@@ -28,13 +28,13 @@
             ]
         },
         {
-            "nombre": "back-laravel",
+            "nombre": "SIGIET",
             "descripcion": "Sistema de inventario de equipos tecnológicos, gestión de préstamos y soporte técnico en producción. Cuenta con RBAC, registro de auditoría, conversión automática de correos IMAP a tickets y exportación de 13 reportes en PDF y Excel. Desarrollado con Laravel, PostgreSQL, Blade y Bootstrap.",
             "estrellas": 1,
             "forks": 0,
             "lenguaje_principal": "PHP",
-            "url": "https://github.com/jordy-D-parra/back-laravel",
-            "actualizado": "2026-12-10T04:10:21+00:00",
+            "url": "https://github.com/jordy-D-parra/SIGIET",
+            "actualizado": "2026-12-10T04:12:08+00:00",
             "lenguajes": [
                 {
                     "nombre": "PHP",
@@ -57,7 +57,7 @@
     ],
     "meta": {
         "total": 2,
-        "generado": "2026-12-10T04:10:22+00:00",
+        "generado": "2026-12-10T04:12:09+00:00",
         "fuente": "API Laravel + GitHub API"
     }
 }
