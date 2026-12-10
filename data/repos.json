@@ -1,0 +1,82 @@
+{
+    "data": [
+        {
+            "nombre": "back-laravel",
+            "descripcion": null,
+            "estrellas": 1,
+            "forks": 0,
+            "lenguaje_principal": "PHP",
+            "url": "https://github.com/jordy-D-parra/back-laravel",
+            "actualizado": "2026-11-29T21:02:49+00:00",
+            "lenguajes": [
+                {
+                    "nombre": "PHP",
+                    "porcentaje": 36.42
+                },
+                {
+                    "nombre": "Blade",
+                    "porcentaje": 30
+                },
+                {
+                    "nombre": "JavaScript",
+                    "porcentaje": 20.59
+                },
+                {
+                    "nombre": "CSS",
+                    "porcentaje": 13
+                }
+            ]
+        },
+        {
+            "nombre": "mi-portafolio",
+            "descripcion": null,
+            "estrellas": 0,
+            "forks": 0,
+            "lenguaje_principal": "HTML",
+            "url": "https://github.com/jordy-D-parra/mi-portafolio",
+            "actualizado": "2026-11-29T21:02:49+00:00",
+            "lenguajes": [
+                {
+                    "nombre": "HTML",
+                    "porcentaje": 54.33
+                },
+                {
+                    "nombre": "CSS",
+                    "porcentaje": 45.67
+                }
+            ]
+        },
+        {
+            "nombre": "api-github",
+            "descripcion": null,
+            "estrellas": 0,
+            "forks": 0,
+            "lenguaje_principal": "Blade",
+            "url": "https://github.com/jordy-D-parra/api-github",
+            "actualizado": "2026-12-10T01:54:15+00:00",
+            "lenguajes": [
+                {
+                    "nombre": "Blade",
+                    "porcentaje": 51.64
+                },
+                {
+                    "nombre": "PHP",
+                    "porcentaje": 47.29
+                },
+                {
+                    "nombre": "JavaScript",
+                    "porcentaje": 0.83
+                },
+                {
+                    "nombre": "CSS",
+                    "porcentaje": 0.24
+                }
+            ]
+        }
+    ],
+    "meta": {
+        "total": 3,
+        "generado": "2026-12-10T02:23:04+00:00",
+        "fuente": "API Laravel + GitHub API"
+    }
+}
