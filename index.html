@@ -81,7 +81,7 @@
 
         </div>
     </section>
-    <section class="projects-section" id="proyectos">
+       <section class="projects-section" id="proyectos">
         <div class="section-head">
             <h2>Proyectos</h2>
             <p class="section-sub">Sistemas que construí, desplegué y documenté.</p>
@@ -155,6 +155,13 @@
             </article>
 
         </div>
+
+        <!-- 👇 NUEVO: Repos dinámicos desde la API (JSON estático) -->
+        <h3 class="projects-subtitle">Repositorios en GitHub</h3>
+        <p class="projects-note">Datos cargados dinámicamente desde mi API en Laravel (exportados como JSON).</p>
+        <div id="repos-github" class="bento-projects">
+            <p class="loading" id="repos-loading">Cargando repositorios…</p>
+        </div>
     </section>
     
     <section class="about-contact" id="sobre-mi">
@@ -205,6 +212,82 @@
             <p class="footer-small">Hecho con HTML y CSS. Sin frameworks.</p>
         </footer>
     </section>
+     <script>
+    (function () {
+      // Ruta relativa: funciona en GitHub Pages con subdirectorio
+      const DATA_URL = './data/repos.json';
+      const contenedor = document.getElementById('repos-github');
+      const loading = document.getElementById('repos-loading');
 
+      function esc(str) {
+        return String(str ?? '').replace(/[&<>"']/g, (c) => ({
+          '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+        }[c]));
+      }
+
+      // Lenguajes "reales" que tienen prioridad sobre Blade/CSS/HTML
+      const PRIORITARIOS = ['PHP', 'JavaScript', 'TypeScript', 'Python', 'Java', 'Go', 'Rust', 'Ruby', 'C#', 'C++'];
+
+      function lenguajePrincipal(repo) {
+        const nombres = (repo.lenguajes || []).map(l => l.nombre);
+        for (const p of PRIORITARIOS) {
+          if (nombres.includes(p)) return p;
+        }
+        return repo.lenguaje_principal || '—';
+      }
+
+      function renderRepo(repo) {
+        const lenguajes = (repo.lenguajes || [])
+          .slice(0, 4) // máximo 4 tags para no saturar
+          .map(l => `<span class="tag">${esc(l.nombre)} ${l.porcentaje}%</span>`)
+          .join('');
+
+        return `
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-label">GitHub</span>
+              <h3>${esc(repo.nombre)}</h3>
+            </div>
+            <p>${esc(repo.descripcion || 'Sin descripción.')}</p>
+            <div class="project-stats">
+              <span title="Estrellas">⭐ ${repo.estrellas ?? 0}</span>
+              <span title="Forks">🍴 ${repo.forks ?? 0}</span>
+              <span title="Lenguaje principal">💻 ${esc(lenguajePrincipal(repo))}</span>
+            </div>
+            <div class="tags">${lenguajes}</div>
+            <div class="demo">
+              <a href="${esc(repo.url)}" target="_blank" rel="noopener">Ver en GitHub →</a>
+            </div>
+          </article>
+        `;
+      }
+
+      async function cargar() {
+        try {
+          const res = await fetch(DATA_URL, { cache: 'no-cache' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const json = await res.json();
+          const repos = json.data || json;
+
+          if (!repos.length) {
+            contenedor.innerHTML = `<p class="empty">Aún no hay repositorios sincronizados.</p>`;
+            return;
+          }
+          contenedor.innerHTML = repos.map(renderRepo).join('');
+        } catch (err) {
+          console.error('Error cargando repos:', err);
+          contenedor.innerHTML = `
+            <p class="error">
+              No se pudieron cargar los repositorios ahora mismo.
+              <a href="https://github.com/jordy-D-parra" target="_blank" rel="noopener">Ver en GitHub →</a>
+            </p>`;
+        } finally {
+          if (loading) loading.remove();
+        }
+      }
+
+      cargar();
+    })();
+    </script>
 </body>
 </html>
