@@ -7,23 +7,25 @@
             "forks": 0,
             "lenguaje_principal": "Blade",
             "url": "https://github.com/jordy-D-parra/api-github",
-            "actualizado": "2026-12-10T04:10:20+00:00",
+            "homepage": null,
+            "preview_image": "https://raw.githubusercontent.com/jordy-D-parra/api-github/main/preview.png",
+            "actualizado": "2026-12-11T19:52:12+00:00",
             "lenguajes": [
                 {
                     "nombre": "Blade",
-                    "porcentaje": 51.64
+                    "porcentaje": 49.52
                 },
                 {
                     "nombre": "PHP",
-                    "porcentaje": 47.29
+                    "porcentaje": 49.45
                 },
                 {
                     "nombre": "JavaScript",
-                    "porcentaje": 0.83
+                    "porcentaje": 0.79
                 },
                 {
                     "nombre": "CSS",
-                    "porcentaje": 0.24
+                    "porcentaje": 0.23
                 }
             ]
         },
@@ -34,7 +36,9 @@
             "forks": 0,
             "lenguaje_principal": "PHP",
             "url": "https://github.com/jordy-D-parra/SIGIET",
-            "actualizado": "2026-12-10T04:12:08+00:00",
+            "homepage": null,
+            "preview_image": "https://raw.githubusercontent.com/jordy-D-parra/SIGIET/main/preview.png",
+            "actualizado": "2026-12-11T19:52:12+00:00",
             "lenguajes": [
                 {
                     "nombre": "PHP",
@@ -57,7 +61,7 @@
     ],
     "meta": {
         "total": 2,
-        "generado": "2026-12-10T04:12:09+00:00",
+        "generado": "2026-12-11T19:52:35+00:00",
         "fuente": "API Laravel + GitHub API"
     }
 }
