@@ -1,449 +1,428 @@
-/* ===== Paleta Arctic Reflection ===== */
+/* ===== EDITORIAL OSCURO — Paleta tinta ===== */
 :root {
-  --bg: #1A2B38;           
-  --surface: #243C4C;      
-  --surface-hover: #2F4A5D; 
-  --text: #F4FCFB;         
-  --muted: #ACBCBF;        
-  --accent: #5289AD;       
-  --accent-light: #8FBAD8; 
-  --border: #335064;       
-  --tag-bg: #2F4A5D;       
+  --bg: #14181c;          /* fondo tinta profunda */
+  --surface: #1c2228;     /* superficie sutil */
+  --ink: #ece7dd;         /* texto claro, tono papel envejecido */
+  --muted: #9a958c;       /* texto secundario */
+  --rule: #2e353d;        /* líneas finas */
+  --accent: #c9a86a;      /* acento dorado apagado, editorial */
 }
 
-/* ===== RESETEO GLOBAL ===== */
-* {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-}
+* { padding: 0; margin: 0; box-sizing: border-box; }
 
-html, body {
-  width: 100%;
-  overflow-x: hidden;
-}
+html, body { width: 100%; overflow-x: hidden; }
 
-/* Tipografía base */
 body {
   background-color: var(--bg);
-  color: var(--text);
+  color: var(--ink);
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
-  line-height: 1.6;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Código y etiquetas técnicas */
-code, .tag {
+code, .tag, .meta {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.8em;
+  font-size: 0.78em;
 }
 
 h1, h2, h3, h4 {
+  font-family: 'Fraunces', Georgia, serif;
   font-weight: 600;
   letter-spacing: -0.02em;
-  color: var(--text);
-  line-height: 1.2;
+  line-height: 1.15;
+  color: var(--ink);
 }
 
-/* ===== Header a pantalla completa ===== */
+/* ===== HERO tipo cubierta de revista ===== */
 .hero-header {
-  background-image: 
-    linear-gradient(
-      to bottom,
-      rgba(26, 43, 56, 0.05) 0%,    
-      rgba(26, 43, 56, 0.95) 100%   
-    ),
-    url('../img/2.jpg'); 
-    
-  background-size: cover;        
-  background-position: center;   
-  background-repeat: no-repeat;  
-  
-  width: 100vw;
-  max-width: 100%;
-  margin: 0;
-  position: relative;
-  left: 0;
-  right: 0;
-
-  padding: 6rem 1.5rem 5rem; 
-  text-align: center;
+  background: var(--bg);
+  width: 100%;
+  padding: 6rem 1.5rem 4rem;
+  border-bottom: 1px solid var(--rule);
 }
 
 .hero-inner {
-  max-width: 640px;
+  max-width: 980px;
   margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  display: grid;
+  grid-template-columns: 1fr 180px;
+  gap: 3rem;
+  align-items: end;
 }
 
 .hero-photo {
   width: 150px;
   height: 150px;
-  border-radius: 50%;
+  border-radius: 0;
   object-fit: cover;
-  border: 3px solid var(--accent); 
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
-  background: var(--surface);
+  border: 1px solid var(--rule);
+  order: 2;
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  align-self: start;
+  filter: grayscale(20%);
 }
 
 .hero-name {
-  font-size: 2.4rem;
-  margin-top: 1.5rem;
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
   font-weight: 700;
   letter-spacing: -0.03em;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  grid-column: 1;
+  margin: 0;
 }
 
 .hero-tagline {
-  color: var(--text);
-  opacity: 0.9;
-  font-size: 1.05rem;
-  margin-top: 0.5rem;
-  max-width: 50ch;
-  font-weight: 400;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+  grid-column: 1;
+  color: var(--muted);
+  font-size: 1.1rem;
+  font-style: italic;
+  max-width: 40ch;
+  margin-top: 0.75rem;
 }
 
-/* ===== Divisor de Círculos Concéntricos ===== */
+.hero-meta {
+  grid-column: 1;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule);
+}
+
+/* ===== Divisor: línea fina ===== */
 .divider {
-  width: 100%;
-  height: 100px; 
-  position: relative;
-  background-color: var(--bg); 
-  display: flex;
-  justify-content: center; 
-  align-items: center; 
-  overflow: hidden; 
+  height: 0;
+  border: none;
+  border-top: 1px solid var(--rule);
+  margin: 0;
 }
 
-.divider::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 0;
-  width: 100%;
-  height: 1px;
-  background-color: var(--border); 
-}
-
-.divider::after {
-  content: "";
-  position: relative;
-  width: 1px; 
-  height: 1px;
-  background-color: var(--border); 
-  border-radius: 50%;
-  box-shadow: 
-    0 0 0 10px var(--bg),
-    0 0 0 11px var(--border),
-    0 0 0 20px var(--bg),
-    0 0 0 21px var(--border),
-    0 0 0 30px var(--bg),
-    0 0 0 31px var(--border),
-    0 0 0 40px var(--bg),
-    0 0 0 41px var(--border),
-    0 0 0 50px var(--bg),
-    0 0 0 51px var(--border);
-}
-
-/* ===== Secciones Generales ===== */
+/* ===== Secciones generales ===== */
 .skills-section, .projects-section, .about-contact {
-  max-width: 1100px;
-  margin: 4rem auto 0;
-  padding: 0 1.5rem;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  border-bottom: 1px solid var(--rule);
 }
 
-.section-head { margin-bottom: 2rem; }
-.section-head h2 { font-size: 1.5rem; }
+.section-head {
+  margin-bottom: 2.5rem;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.section-head h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 600;
+}
+
+/* numeración editorial de secciones */
+.section-head h2::before {
+  content: "01 / ";
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6em;
+  color: var(--accent);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin-right: 0.25rem;
+  vertical-align: middle;
+}
+
+.skills-section .section-head h2::before { content: "01 / "; }
+.projects-section .section-head h2::before { content: "02 / "; }
+.about-contact .section-head h2::before { content: "03 / "; }
+
 .section-sub {
   color: var(--muted);
   font-size: 0.95rem;
-  margin-top: 0.4rem;
+  font-style: italic;
 }
 
-/* ===== Habilidades ===== */
-.skills-section {
-  max-width: 1000px; 
-}
-
+/* ===== HABILIDADES: lista en 2 columnas, sin tarjetas ===== */
 .bento-skills {
   display: grid;
-  grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales */
-  gap: 1.5rem; 
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0;
+  column-gap: 3rem;
+  border-top: 1px solid var(--rule);
 }
 
 .skill-card {
-  background-color: transparent; 
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 1.5rem;
-  box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.02); 
-  transition: border-color 0.2s ease;
-}
-.skill-card:hover { 
-  border-color: var(--accent); 
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  padding: 1.5rem 0;
+  box-shadow: none;
 }
 
 .skill-card-title {
-  font-size: 1.15rem; 
-  text-transform: none; 
-  letter-spacing: normal;
-  color: var(--accent-light); 
-  font-weight: 700;
-  margin-bottom: 1.25rem;
-  display: flex;
-  justify-content: space-between; 
-  align-items: center;
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 1rem;
 }
 
 .skill-item {
-  display: block; 
-  padding: 0.75rem 0;
-  border-bottom: 2px solid rgba(255, 255, 255, 0.1); 
+  display: block;
+  padding: 0.4rem 0;
+  border-bottom: 1px dotted var(--rule);
 }
 
-.skill-item:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
+.skill-item:last-child { border-bottom: none; }
 
-.skill-name {
-  font-size: 1rem;
-  color: var(--text);
-  font-weight: 400;
-}
-
+.skill-name { font-size: 0.95rem; color: var(--ink); font-weight: 400; }
 .skill-status {
-  font-size: 0.85rem;
-  color: #698696; 
-  margin-left: 0.3rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  color: var(--muted);
+  margin-left: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
 }
 
-/* ===== Responsive ===== */
-@media (max-width: 900px) {
-  .bento-skills { 
-    grid-template-columns: 1fr; /* 1 columna en tablets y móviles */
-  }
-  .project-card { grid-column: span 12; }
-  .about-card, .contact-card { grid-column: span 12; }
-}
-
-/* ===== Proyectos ===== */
+/* ===== PROYECTOS: índice tipo tabla de contenidos ===== */
 .bento-projects {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 1.25rem;
+  display: block;
+  border-top: 1px solid var(--rule);
 }
+
 .project-card {
-  grid-column: span 6;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 1.75rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem 2rem;
+  align-items: baseline;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--rule);
+  border-radius: 0;
+  padding: 1.75rem 0;
+  transition: background 0.15s ease;
+}
+
+.project-card:hover {
+  background: rgba(201, 168, 106, 0.04);
+}
+
+.project-card.project-featured {
+  grid-column: auto;
+  background: transparent;
+}
+
+.project-top {
   display: flex;
   flex-direction: column;
-  transition: transform 0.2s ease, border-color 0.2s ease;
-}
-.project-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
-}
-.project-featured {
-  grid-column: span 12;
-  background: linear-gradient(135deg, var(--surface) 0%, #1E3240 100%);
-  border-color: var(--accent);
+  gap: 0.25rem;
+  grid-column: 1 / -1;
 }
 
 .project-label {
-  font-size: 0.7rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  font-weight: 700;
-  color: var(--accent-light);
-}
-.project-card h3 {
-  font-size: 1.15rem;
-  margin-top: 0.4rem;
-  margin-bottom: 0.75rem;
-}
-.project-featured h3 { font-size: 1.4rem; }
-.project-card p {
-  color: var(--muted);
-  font-size: 0.95rem;
-  margin-bottom: 0.5rem;
+  color: var(--accent);
+  font-weight: 500;
 }
 
-.tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; padding-top: 1rem; }
-.tag {
-  background: var(--tag-bg);
-  color: var(--muted);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 0.2rem 0.6rem;
+.project-card h3 {
+  font-size: 1.35rem;
+  margin: 0;
+  font-weight: 600;
 }
+
+.project-featured h3 { font-size: 1.6rem; }
+
+.project-card p {
+  grid-column: 1;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin: 0.5rem 0 0;
+  max-width: 70ch;
+}
+
+.tags {
+  grid-column: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  padding-top: 0;
+}
+
+.tag {
+  background: transparent;
+  color: var(--muted);
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+}
+
+.tag::after { content: " ·"; }
+.tag:last-child::after { content: ""; }
 
 .demo {
-  margin-top: 1.25rem;
+  grid-column: 1;
+  margin-top: 0.75rem;
   font-size: 0.85rem;
-  background: rgba(82, 137, 173, 0.1);
-  border-left: 3px solid var(--accent);
-  padding: 0.75rem 1rem;
-  border-radius: 0 4px 4px 0;
-  color: var(--text);
+  background: transparent;
+  border-left: none;
+  padding: 0;
+  border-radius: 0;
+  color: var(--muted);
 }
-.demo code {
-  background: rgba(82, 137, 173, 0.2);
-  color: var(--accent-light);
-  padding: 0.15rem 0.4rem;
-  border-radius: 4px;
-}
-.demo a { color: var(--accent-light); font-weight: 600; text-decoration: none; }
-.demo a:hover { text-decoration: underline; }
 
-/* ===== Sobre mí + contacto ===== */
+.demo a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid var(--accent);
+}
+.demo a:hover { opacity: 0.7; }
+.demo code {
+  background: transparent;
+  color: var(--ink);
+  padding: 0;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* stats de repos */
+.project-stats {
+  grid-column: 2;
+  grid-row: 2;
+  display: flex;
+  gap: 1rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin: 0;
+  align-self: start;
+  white-space: nowrap;
+}
+
+.projects-subtitle {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 3rem 0 0.25rem;
+  color: var(--ink);
+}
+
+.projects-note {
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--muted);
+  margin: 0 0 1rem;
+}
+
+/* ===== ABOUT + CONTACTO ===== */
 .bento-about {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 1.25rem;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 3rem;
+  align-items: start;
 }
+
 .about-card, .contact-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 1.75rem;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
 }
-.about-card { grid-column: span 7; }
-.contact-card { grid-column: span 5; }
 
 .about-title, .contact-title {
-  font-size: 0.75rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--accent-light);
-  font-weight: 700;
-  margin-bottom: 1rem;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule);
 }
+
 .about-card p {
   color: var(--muted);
   font-size: 0.95rem;
   margin-bottom: 1rem;
 }
-.about-card p:last-child { margin-bottom: 0; }
 
 .contact-list {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 0;
 }
+
 .contact-list li {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px dotted var(--rule);
 }
+
 .contact-label {
-  font-size: 0.7rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #698696;
-  font-weight: 600;
-}
-.contact-list a {
-  color: var(--text);
-  text-decoration: none;
-  font-size: 0.95rem;
+  color: var(--muted);
   font-weight: 500;
+  align-self: center;
+}
+
+.contact-list a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.92rem;
   transition: color 0.2s;
 }
-.contact-list a:hover { color: var(--accent-light); }
+.contact-list a:hover { color: var(--accent); }
 
-/* ===== Footer ===== */
+/* ===== FOOTER ===== */
 .site-footer {
-  margin-top: 4rem;
-  padding-top: 2rem;
-  border-top: 1px solid var(--border);
-  text-align: center;
-}
-.site-footer p {
-  color: var(--muted);
-  font-size: 0.85rem;
-}
-.footer-small {
-  margin-top: 0.5rem;
-  font-size: 0.75rem !important;
-  color: #698696 !important;
-}
-
-/* ===== Responsive ===== */
-@media (max-width: 900px) {
-  .bento-skills { 
-    grid-template-columns: repeat(2, 1fr); 
-  }
-  .skill-card-wide {
-    grid-column: span 2; /* Ocupa las 2 columnas en tablet */
-  }
-  .project-card { grid-column: span 12; }
-  .about-card, .contact-card { grid-column: span 12; }
-}
-
-@media (max-width: 600px) {
-  .hero-header { padding: 4rem 1.25rem 3rem; }
-  .hero-photo { width: 120px; height: 120px; }
-  .hero-name { font-size: 2rem; }
-  
-  .bento-skills { 
-    grid-template-columns: 1fr; 
-  }
-  .skill-card-wide {
-    grid-column: span 1; 
-  }
-  .skill-grid-inner {
-    grid-template-columns: 1fr; /* Una sola columna en celular */
-  }
-  
-  .bento-projects, .bento-about { grid-template-columns: 1fr; }
-  .project-card, .about-card, .contact-card { grid-column: span 1; }
-}
-
-/* ===== Repos dinámicos desde API ===== */
-.projects-subtitle {
-  margin: 2.5rem 0 .25rem;
-  font-size: 1.15rem;
-  font-weight: 600;
-}
-
-.projects-note {
-  margin: 0 0 1rem;
-  font-size: .85rem;
-  opacity: .7;
-}
-
-.project-stats {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+  text-align: left;
+  border-top: 1px solid var(--rule);
   display: flex;
+  justify-content: space-between;
   gap: 1rem;
-  font-size: .9rem;
-  margin: .5rem 0 .75rem;
-  opacity: .9;
   flex-wrap: wrap;
 }
 
-.project-stats span {
-  display: inline-flex;
-  align-items: center;
-  gap: .25rem;
+.site-footer p { color: var(--muted); font-size: 0.8rem; }
+.footer-small { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem !important; }
+
+/* ===== Responsive ===== */
+@media (max-width: 800px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .hero-photo { order: 0; grid-column: 1; grid-row: auto; width: 110px; height: 110px; }
+  .hero-name { font-size: clamp(2.2rem, 9vw, 3.2rem); }
+
+  .bento-skills { grid-template-columns: 1fr; column-gap: 0; }
+  .bento-about { grid-template-columns: 1fr; gap: 2rem; }
+
+  .project-card { grid-template-columns: 1fr; }
+  .project-stats { grid-column: 1; grid-row: auto; }
+
+  .site-footer { flex-direction: column; gap: 0.5rem; }
 }
 
-.loading,
-.empty,
-.error {
-  opacity: .75;
-  font-style: italic;
-}
-
-.error a {
-  color: inherit;
-  text-decoration: underline;
+@media (max-width: 500px) {
+  .hero-header { padding: 4rem 1.25rem 3rem; }
+  .skill-card { padding: 1.25rem 0; }
+  .contact-list li { grid-template-columns: 1fr; gap: 0.2rem; }
 }

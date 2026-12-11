@@ -4,22 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jordanys Parra | Desarrollador Backend</title>
-    
-    <!-- Fuentes necesarias para el CSS -->
+
+    <!-- Fuentes: Fraunces (editorial serif) + Inter + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-    
-    <!-- Tu hoja de estilos -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/portafolio.css">
 </head>
 <body>
+
+    <!-- ===== HERO tipo cubierta de revista ===== -->
     <header class="hero-header">
         <div class="hero-inner">
             <img
                 class="hero-photo"
                 src="img/foto_1mb.jpg"
-                alt="Foto de Tu Nombre"
+                alt="Foto de Jordanys Parra"
                 width="160"
                 height="160"
             />
@@ -27,12 +28,14 @@
             <p class="hero-tagline">
                 Construyo sistemas que resuelven problemas reales, y los pongo en producción.
             </p>
+            <p class="hero-meta">Yaracuy, VE · Backend · 2026</p>
         </div>
     </header>
 
     <div class="divider"></div>
 
-        <section class="skills-section" id="habilidades">
+    <!-- ===== 01 / HABILIDADES ===== -->
+    <section class="skills-section" id="habilidades">
         <div class="section-head">
             <h2>Habilidades técnicas</h2>
             <p class="section-sub">Habilidades técnicas que respaldan mi portafolio.</p>
@@ -40,7 +43,6 @@
 
         <div class="bento-skills">
 
-            <!-- 1. Backend y Datos -->
             <article class="skill-card">
                 <h3 class="skill-card-title">Backend y Datos</h3>
                 <div class="skill-item"><span class="skill-name">PHP / Laravel</span></div>
@@ -50,7 +52,6 @@
                 <div class="skill-item"><span class="skill-name">Eloquent ORM</span></div>
             </article>
 
-            <!-- 2. Frontend -->
             <article class="skill-card">
                 <h3 class="skill-card-title">Desarrollo Frontend</h3>
                 <div class="skill-item"><span class="skill-name">Blade + Bootstrap</span></div>
@@ -60,7 +61,6 @@
                 <div class="skill-item"><span class="skill-name">Vue / React <span class="skill-status">(en curso)</span></span></div>
             </article>
 
-            <!-- 3. Infraestructura -->
             <article class="skill-card">
                 <h3 class="skill-card-title">Infraestructura</h3>
                 <div class="skill-item"><span class="skill-name">Entornos Linux (Desktop y CLI)</span></div>
@@ -69,7 +69,6 @@
                 <div class="skill-item"><span class="skill-name">Docker <span class="skill-status">(en curso)</span></span></div>
             </article>
 
-            <!-- 4. Calidad y Flujo -->
             <article class="skill-card">
                 <h3 class="skill-card-title">Calidad y Flujo</h3>
                 <div class="skill-item"><span class="skill-name">Git / GitHub</span></div>
@@ -81,93 +80,25 @@
 
         </div>
     </section>
-       <section class="projects-section" id="proyectos">
+
+    <!-- ===== 02 / PROYECTOS (solo dinámicos desde la API) ===== -->
+    <section class="projects-section" id="proyectos">
         <div class="section-head">
             <h2>Proyectos</h2>
             <p class="section-sub">Sistemas que construí, desplegué y documenté.</p>
         </div>
 
-        <div class="bento-projects">
-
-            <!-- Proyecto destacado -->
-            <article class="project-card project-featured">
-                <div class="project-top">
-                    <span class="project-label">Proyecto destacado</span>
-                    <h3>SIGIET — Sistema de Gestión de Inventario de Equipos Tecnológicos</h3>
-                </div>
-                <p>
-                    Proyecto sociotecnológico del PNF en Informática para la Gobernación del Estado Yaracuy.
-                    Integra inventario, solicitudes de préstamo y servicio técnico. Acceso restringido:
-                    el administrador da de alta a los trabajadores y les crea sus credenciales, conforme
-                    a los requisitos de seguridad de la institución.
-                </p>
-                <p>
-                    Equipo de 5 personas. Mi rol: backend, modelo de datos PostgreSQL, permisos por rol,
-                    auditoría de acciones y despliegue en producción.
-                </p>
-                <div class="tags">
-                    <span class="tag">Laravel</span>
-                    <span class="tag">PostgreSQL</span>
-                    <span class="tag">Bootstrap</span>
-                    <span class="tag">Blade</span>
-                    <span class="tag">AlwaysData</span>
-                </div>
-                <div class="demo">
-                    Demo: <a href="https://sigiet.alwaysdata.net" target="_blank" rel="noopener">sigiet.alwaysdata.net</a>
-                    — usuario <code>prueba</code> / contraseña <code>prueba</code>
-                </div>
-            </article>
-
-            <!-- Proyecto secundario -->
-            <article class="project-card">
-                <div class="project-top">
-                    <span class="project-label">En desarrollo</span>
-                    <h3>API REST con tests y CI/CD</h3>
-                </div>
-                <p>
-                    API propia documentada con OpenAPI, autenticación por tokens (Sanctum),
-                    tests con PHPUnit y pipeline de GitHub Actions.
-                </p>
-                <div class="tags">
-                    <span class="tag">Laravel</span>
-                    <span class="tag">Sanctum</span>
-                    <span class="tag">PHPUnit</span>
-                    <span class="tag">GitHub Actions</span>
-                </div>
-            </article>
-
-            <!-- Proyecto secundario -->
-            <article class="project-card">
-                <div class="project-top">
-                    <span class="project-label">En planificación</span>
-                    <h3>Sistema de registro de ganado con sincronización offline</h3>
-                </div>
-                <p>
-                    MVP para ganaderos de Yaracuy: registro de animales con foto de arete, inventario
-                    web y sincronización desde el teléfono cuando hay red. Validado con ganaderos reales.
-                </p>
-                <div class="tags">
-                    <span class="tag">Laravel</span>
-                    <span class="tag">PostgreSQL</span>
-                    <span class="tag">PWA</span>
-                    <span class="tag">Python</span>
-                </div>
-            </article>
-
-        </div>
-
-        <!-- 👇 NUEVO: Repos dinámicos desde la API (JSON estático) -->
         <h3 class="projects-subtitle">Repositorios en GitHub</h3>
         <p class="projects-note">Datos cargados dinámicamente desde mi API en Laravel (exportados como JSON).</p>
         <div id="repos-github" class="bento-projects">
             <p class="loading" id="repos-loading">Cargando repositorios…</p>
         </div>
     </section>
-    
+
+    <!-- ===== 03 / SOBRE MÍ + 04 / CONTACTO ===== -->
     <section class="about-contact" id="sobre-mi">
         <div class="bento-about">
 
-            <!-- Sobre mí -->
             <article class="about-card">
                 <h2 class="about-title">Sobre mí</h2>
                 <p>
@@ -182,7 +113,6 @@
                 </p>
             </article>
 
-            <!-- Contacto -->
             <article class="contact-card">
                 <h2 class="contact-title">Contacto</h2>
                 <ul class="contact-list">
@@ -212,9 +142,9 @@
             <p class="footer-small">Hecho con HTML y CSS. Sin frameworks.</p>
         </footer>
     </section>
-     <script>
+
+    <script>
     (function () {
-      // Ruta relativa: funciona en GitHub Pages con subdirectorio
       const DATA_URL = './data/repos.json';
       const contenedor = document.getElementById('repos-github');
       const loading = document.getElementById('repos-loading');
@@ -225,7 +155,6 @@
         }[c]));
       }
 
-      // Lenguajes "reales" que tienen prioridad sobre Blade/CSS/HTML
       const PRIORITARIOS = ['PHP', 'JavaScript', 'TypeScript', 'Python', 'Java', 'Go', 'Rust', 'Ruby', 'C#', 'C++'];
 
       function lenguajePrincipal(repo) {
@@ -238,7 +167,7 @@
 
       function renderRepo(repo) {
         const lenguajes = (repo.lenguajes || [])
-          .slice(0, 4) // máximo 4 tags para no saturar
+          .slice(0, 4)
           .map(l => `<span class="tag">${esc(l.nombre)} ${l.porcentaje}%</span>`)
           .join('');
 
@@ -250,9 +179,9 @@
             </div>
             <p>${esc(repo.descripcion || 'Sin descripción.')}</p>
             <div class="project-stats">
-              <span title="Estrellas">⭐ ${repo.estrellas ?? 0}</span>
-              <span title="Forks">🍴 ${repo.forks ?? 0}</span>
-              <span title="Lenguaje principal">💻 ${esc(lenguajePrincipal(repo))}</span>
+              <span title="Estrellas">${repo.estrellas ?? 0} ★</span>
+              <span title="Forks">${repo.forks ?? 0} ⑂</span>
+              <span title="Lenguaje principal">${esc(lenguajePrincipal(repo))}</span>
             </div>
             <div class="tags">${lenguajes}</div>
             <div class="demo">
